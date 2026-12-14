@@ -1,0 +1,407 @@
+@import "tailwindcss";
+
+@theme {
+  --color-royal: #071B3A;
+  --color-gold: #F5C928;
+  --color-pure: #FFFFFF;
+  --font-display: "Playfair Display", "Bodoni Moda", "Didot", Georgia, serif;
+  --font-brand: "Playfair Display", "Bodoni Moda", "Didot", Georgia, serif;
+  --font-header-roman: "Cinzel", "Trajan Pro", Georgia, serif;
+  --font-sans: "Playfair Display", "Bodoni Moda", "Didot", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --text-xs: 0.8125rem;
+  --text-xs--line-height: 1.45;
+  --text-sm: 0.9375rem;
+  --text-sm--line-height: 1.5;
+  --text-base: 1.0625rem;
+  --text-base--line-height: 1.65;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-optical-sizing: auto;
+    font-weight: 500;
+    scroll-behavior: smooth;
+    background-color: #FFFFFF;
+    color: #071B3A;
+    line-height: 1.65;
+    font-variant-numeric: lining-nums;
+    font-feature-settings: "kern" 1, "liga" 1, "lnum" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display, .font-brand {
+    font-family: var(--font-display);
+    font-optical-sizing: auto;
+    text-wrap: balance;
+    letter-spacing: 0.015em;
+    font-variant-numeric: lining-nums tabular-nums;
+    font-feature-settings: "kern" 1, "liga" 1, "lnum" 1, "tnum" 1;
+  }
+
+  .font-header-roman {
+    font-family: var(--font-header-roman);
+    font-variant-numeric: lining-nums tabular-nums;
+    font-feature-settings: "kern" 1, "liga" 1, "lnum" 1, "tnum" 1;
+  }
+
+  h1 {
+    letter-spacing: 0.02em;
+    line-height: 1.08;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: lining-nums tabular-nums;
+    font-feature-settings: "lnum" 1, "tnum" 1;
+  }
+}
+
+/* Signature Luxury Visual Effects (Strictly #071B3A, #F5C928, #FFFFFF) */
+.luxury-card {
+  position: relative;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.35s ease;
+}
+
+.luxury-card:hover {
+  transform: translateY(-4px);
+  border-color: #F5C928;
+  box-shadow: 0 14px 34px rgba(7, 27, 58, 0.1), 0 0 0 1px rgba(245, 201, 40, 0.45);
+}
+
+.luxury-card-dark {
+  position: relative;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.35s ease;
+}
+
+.luxury-card-dark:hover {
+  transform: translateY(-4px);
+  border-color: #F5C928;
+  box-shadow: 0 16px 40px rgba(245, 201, 40, 0.18), 0 0 0 1px rgba(245, 201, 40, 0.55);
+}
+
+.luxury-btn-sweep {
+  position: relative;
+  overflow: hidden;
+}
+
+.luxury-btn-sweep::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -130%;
+  width: 55%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.25);
+  transform: skewX(-24deg);
+  transition: left 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.luxury-btn-sweep:hover::after {
+  left: 145%;
+}
+
+.luxury-divider {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.luxury-divider::before,
+.luxury-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: rgba(245, 201, 40, 0.45);
+}
+
+/* Royal Slanted Two-Tone Parallelogram Button System (Strictly #071B3A, #F5C928, #FFFFFF) */
+.royal-btn {
+  position: relative;
+  border: none;
+  background: transparent;
+  padding: 0 7px;
+  text-decoration: none;
+  cursor: pointer;
+  font-variant-numeric: lining-nums tabular-nums;
+  font-feature-settings: "lnum" 1, "tnum" 1;
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.2s ease;
+}
+
+.royal-btn:active:not(:disabled) {
+  transform: translateY(1px) scale(0.99);
+}
+
+.royal-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.royal-btn:focus-visible {
+  outline: 2px solid #F5C928;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.royal-btn-shell {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 7px;
+  right: 7px;
+  z-index: 1;
+  display: flex;
+  align-items: stretch;
+  transform: skewX(-20deg);
+  border-radius: 7px;
+  background-color: #071B3A;
+  border: 1.5px solid #F5C928;
+  overflow: hidden;
+  pointer-events: none;
+  box-shadow:
+    0 0 0 1px rgba(7, 27, 58, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    0 4px 14px rgba(7, 27, 58, 0.26),
+    0 0 14px rgba(245, 201, 40, 0.18);
+  transition:
+    box-shadow 0.24s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.22s ease;
+}
+
+.royal-btn-shell-left {
+  flex-shrink: 0;
+  background-color: #071B3A;
+  box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.28);
+  transition: background-color 0.22s ease;
+}
+
+.royal-btn-shell-right {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  background-color: #F5C928;
+  border-top-left-radius: 6px;
+  border-bottom-left-radius: 6px;
+  border-left: 1.5px solid #FFFFFF;
+  overflow: hidden;
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.55),
+    inset 0 -1.5px 0 rgba(7, 27, 58, 0.14);
+  transition: background-color 0.22s ease, border-color 0.22s ease;
+}
+
+.royal-btn-shell-right::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -130%;
+  width: 55%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.34);
+  transition: left 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.royal-btn:hover:not(:disabled) .royal-btn-shell-right::after {
+  left: 145%;
+}
+
+.royal-btn:hover:not(:disabled) .royal-btn-shell,
+.royal-btn:focus-visible:not(:disabled) .royal-btn-shell {
+  box-shadow:
+    0 0 0 1.5px #F5C928,
+    inset 0 1px 0 rgba(255, 255, 255, 0.6),
+    0 6px 20px rgba(245, 201, 40, 0.36);
+}
+
+/* Active / Selected state: Gold Icon Wing + Dark Royal Blue Label Wing */
+.royal-btn-shell-active {
+  background-color: #F5C928;
+  border-color: #F5C928;
+}
+
+.royal-btn-shell-active .royal-btn-shell-left {
+  background-color: #F5C928;
+  box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+.royal-btn-shell-active .royal-btn-shell-right {
+  background-color: #071B3A;
+  border-left-color: #F5C928;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.25),
+    inset 0 -1px 0 rgba(245, 201, 40, 0.25);
+}
+
+.royal-btn-shell-active .royal-btn-shell-right::after {
+  background: rgba(245, 201, 40, 0.2);
+}
+
+/* Icon-only slanted badge */
+.royal-icon-btn {
+  position: relative;
+  border: none;
+  background: transparent;
+  padding: 0 5px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.2s ease;
+}
+
+.royal-icon-btn:active:not(:disabled) {
+  transform: translateY(1px) scale(0.97);
+}
+
+.royal-icon-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.royal-icon-btn:focus-visible {
+  outline: 2px solid #F5C928;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.royal-icon-btn-shell {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 5px;
+  right: 5px;
+  transform: skewX(-20deg);
+  border-radius: 6px;
+  background-color: #071B3A;
+  border: 1.5px solid #F5C928;
+  pointer-events: none;
+  box-shadow:
+    0 0 0 1px rgba(7, 27, 58, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35),
+    0 4px 12px rgba(7, 27, 58, 0.26);
+  transition: background-color 0.2s ease, box-shadow 0.22s ease;
+}
+
+.royal-icon-btn:hover:not(:disabled) .royal-icon-btn-shell {
+  box-shadow:
+    0 0 0 1.5px #F5C928,
+    inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    0 6px 16px rgba(245, 201, 40, 0.34);
+}
+
+.royal-icon-btn-shell-active {
+  background-color: #F5C928;
+  border-color: #071B3A;
+  box-shadow:
+    0 0 0 1.5px #F5C928,
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    0 4px 12px rgba(245, 201, 40, 0.35);
+}
+
+/* Header Navigation Clean Beveled Porcelain Pill with Sweeping Dark Royal Blue Frame (Strictly #071B3A, #F5C928, #FFFFFF) */
+.header-nav-pill {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  border: none;
+  background: transparent;
+  padding: 0;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.header-nav-pill::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -5px;
+  bottom: -5.5px;
+  border-radius: 9999px;
+  background-color: #071B3A;
+  border: 1px solid #071B3A;
+  transform-origin: 18% 24%;
+  transform: rotate(1.35deg);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.55),
+    inset 0 -2px 4px rgba(245, 201, 40, 0.28),
+    0 3px 9px rgba(7, 27, 58, 0.24);
+  pointer-events: none;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.header-nav-pill:hover::before {
+  transform: rotate(1.75deg) scale(1.015);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.65),
+    inset 0 -2px 4px rgba(245, 201, 40, 0.45),
+    0 5px 14px rgba(7, 27, 58, 0.3);
+}
+
+.header-nav-pill:active {
+  transform: translateY(1px) scale(0.985);
+}
+
+.header-nav-pill:focus-visible {
+  outline: 2px solid #F5C928;
+  outline-offset: 5px;
+}
+
+.header-nav-pill-inner {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 9999px;
+  background-color: #FFFFFF;
+  color: #071B3A;
+  border: 1.5px solid #FFFFFF;
+  box-shadow:
+    0 0 0 1.25px #F5C928,
+    inset 0 2px 3px #FFFFFF,
+    inset 0 -3px 6px rgba(7, 27, 58, 0.13),
+    inset 0 0 0 1px rgba(7, 27, 58, 0.12);
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.22s ease;
+}
+
+.header-nav-pill:hover .header-nav-pill-inner {
+  box-shadow:
+    0 0 0 1.5px #F5C928,
+    inset 0 2px 4px #FFFFFF,
+    inset 0 -3px 6px rgba(7, 27, 58, 0.1),
+    inset 0 0 0 1px rgba(245, 201, 40, 0.45);
+}
+
+.header-nav-pill-active .header-nav-pill-inner {
+  background-color: #F5C928;
+  color: #071B3A;
+  border-color: #FFFFFF;
+  box-shadow:
+    0 0 0 1.25px #F5C928,
+    inset 0 2px 4px rgba(255, 255, 255, 0.72),
+    inset 0 -3px 6px rgba(7, 27, 58, 0.18),
+    0 2px 10px rgba(245, 201, 40, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

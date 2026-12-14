@@ -1,0 +1,658 @@
+{
+  "schemaVersion": 5,
+  "services": [
+    {
+      "id": "srv-hair-1",
+      "category": "Hair",
+      "subGroup": "Haircuts",
+      "name": "Layer Cut",
+      "image": "/assets/aistudio/image_90e05b69.png",
+      "featured": true
+    },
+    {
+      "id": "srv-hair-2",
+      "category": "Hair",
+      "subGroup": "Haircuts",
+      "name": "U Cut",
+      "image": "/assets/aistudio/image_90e05b69.png",
+      "featured": false
+    },
+    {
+      "id": "srv-hair-3",
+      "category": "Hair",
+      "subGroup": "Haircuts",
+      "name": "V Cut",
+      "image": "/assets/aistudio/image_90e05b69.png",
+      "featured": false
+    },
+    {
+      "id": "srv-hair-4",
+      "category": "Hair",
+      "subGroup": "Haircuts",
+      "name": "Step Cut",
+      "image": "/assets/aistudio/image_90e05b69.png",
+      "featured": false
+    },
+    {
+      "id": "srv-hair-5",
+      "category": "Hair",
+      "subGroup": "Haircuts",
+      "name": "Hair Trimming",
+      "image": "/assets/aistudio/image_90e05b69.png",
+      "featured": false
+    },
+    {
+      "id": "srv-hair-6",
+      "category": "Hair",
+      "subGroup": "Hair Styling",
+      "name": "Blow Dry",
+      "image": "/assets/aistudio/image_90e05b69.png",
+      "featured": false
+    },
+    {
+      "id": "srv-hair-7",
+      "category": "Hair",
+      "subGroup": "Hair Styling",
+      "name": "Hair Straightening",
+      "image": "/assets/aistudio/image_90e05b69.png",
+      "featured": false
+    },
+    {
+      "id": "srv-hair-8",
+      "category": "Hair",
+      "subGroup": "Hair Styling",
+      "name": "Hair Curls",
+      "image": "/assets/aistudio/image_90e05b69.png",
+      "featured": false
+    },
+    {
+      "id": "srv-hair-9",
+      "category": "Hair",
+      "subGroup": "Hair Styling",
+      "name": "Hair Ironing",
+      "image": "/assets/aistudio/image_90e05b69.png",
+      "featured": false
+    },
+    {
+      "id": "srv-hair-10",
+      "category": "Hair",
+      "subGroup": "Hair Colour",
+      "name": "Global Hair Colour",
+      "image": "/assets/aistudio/image_90e05b69.png",
+      "featured": false
+    },
+    {
+      "id": "srv-hair-11",
+      "category": "Hair",
+      "subGroup": "Hair Colour",
+      "name": "Root Touch-up",
+      "image": "/assets/aistudio/image_90e05b69.png",
+      "featured": false
+    },
+    {
+      "id": "srv-hair-12",
+      "category": "Hair",
+      "subGroup": "Hair Colour",
+      "name": "Hair Highlights",
+      "image": "/assets/aistudio/image_90e05b69.png",
+      "featured": false
+    },
+    {
+      "id": "srv-hair-13",
+      "category": "Hair",
+      "subGroup": "Hair Colour",
+      "name": "Fashion Colour",
+      "image": "/assets/aistudio/image_90e05b69.png",
+      "featured": false
+    },
+    {
+      "id": "srv-hair-14",
+      "category": "Hair",
+      "subGroup": "Hair Treatments",
+      "name": "Keratin Treatment",
+      "image": "/assets/aistudio/image_90e05b69.png",
+      "featured": true
+    },
+    {
+      "id": "srv-hair-15",
+      "category": "Hair",
+      "subGroup": "Hair Treatments",
+      "name": "Hair Smoothening",
+      "image": "/assets/aistudio/image_90e05b69.png",
+      "featured": false
+    },
+    {
+      "id": "srv-hair-16",
+      "category": "Hair",
+      "subGroup": "Hair Treatments",
+      "name": "Hair Rebonding",
+      "image": "/assets/aistudio/image_90e05b69.png",
+      "featured": false
+    },
+    {
+      "id": "srv-hair-17",
+      "category": "Hair",
+      "subGroup": "Hair Treatments",
+      "name": "Nano Silk Protein Treatment",
+      "image": "/assets/aistudio/image_90e05b69.png",
+      "featured": false
+    },
+    {
+      "id": "srv-hair-18",
+      "category": "Hair",
+      "subGroup": "Hair Spa",
+      "name": "Nourishing Hair Spa",
+      "image": "/assets/aistudio/image_90e05b69.png",
+      "featured": false
+    },
+    {
+      "id": "srv-hair-19",
+      "category": "Hair",
+      "subGroup": "Hair Spa",
+      "name": "Dandruff Hair Spa",
+      "image": "/assets/aistudio/image_90e05b69.png",
+      "featured": false
+    },
+    {
+      "id": "srv-hair-20",
+      "category": "Hair",
+      "subGroup": "Hair Spa",
+      "name": "Hair Repair Spa",
+      "image": "/assets/aistudio/image_90e05b69.png",
+      "featured": false
+    },
+    {
+      "id": "srv-hair-21",
+      "category": "Hair",
+      "subGroup": "Hair Wash",
+      "name": "Shampoo",
+      "image": "/assets/aistudio/image_90e05b69.png",
+      "featured": false
+    },
+    {
+      "id": "srv-hair-22",
+      "category": "Hair",
+      "subGroup": "Hair Wash",
+      "name": "Conditioning",
+      "image": "/assets/aistudio/image_90e05b69.png",
+      "featured": false
+    },
+    {
+      "id": "srv-hair-23",
+      "category": "Hair",
+      "subGroup": "Hair Wash",
+      "name": "Hair Wash",
+      "image": "/assets/aistudio/image_90e05b69.png",
+      "featured": false
+    },
+    {
+      "id": "srv-skin-1",
+      "category": "Skin Care & Facial",
+      "subGroup": "Cleanup",
+      "name": "Normal Cleanup",
+      "image": "/assets/aistudio/a36fd46e-62a5-4705-9363-b88da8a1c3c2_0d947c21.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-skin-2",
+      "category": "Skin Care & Facial",
+      "subGroup": "Cleanup",
+      "name": "Fruit Cleanup",
+      "image": "/assets/aistudio/a36fd46e-62a5-4705-9363-b88da8a1c3c2_0d947c21.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-skin-3",
+      "category": "Skin Care & Facial",
+      "subGroup": "Basic Facial",
+      "name": "Fruit Facial",
+      "image": "/assets/aistudio/a36fd46e-62a5-4705-9363-b88da8a1c3c2_0d947c21.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-skin-4",
+      "category": "Skin Care & Facial",
+      "subGroup": "Basic Facial",
+      "name": "Gold Facial",
+      "image": "/assets/aistudio/a36fd46e-62a5-4705-9363-b88da8a1c3c2_0d947c21.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-skin-5",
+      "category": "Skin Care & Facial",
+      "subGroup": "Basic Facial",
+      "name": "Diamond Facial",
+      "image": "/assets/aistudio/a36fd46e-62a5-4705-9363-b88da8a1c3c2_0d947c21.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-skin-6",
+      "category": "Skin Care & Facial",
+      "subGroup": "Advanced Facial",
+      "name": "Hydra Facial 7-in-1",
+      "image": "/assets/aistudio/a36fd46e-62a5-4705-9363-b88da8a1c3c2_0d947c21.jpg",
+      "featured": true
+    },
+    {
+      "id": "srv-skin-7",
+      "category": "Skin Care & Facial",
+      "subGroup": "Advanced Facial",
+      "name": "Hydra Facial 10-in-1",
+      "image": "/assets/aistudio/a36fd46e-62a5-4705-9363-b88da8a1c3c2_0d947c21.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-skin-8",
+      "category": "Skin Care & Facial",
+      "subGroup": "Skin Treatments",
+      "name": "De-Tan Treatment",
+      "image": "/assets/aistudio/a36fd46e-62a5-4705-9363-b88da8a1c3c2_0d947c21.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-skin-9",
+      "category": "Skin Care & Facial",
+      "subGroup": "Skin Treatments",
+      "name": "Face Bleach",
+      "image": "/assets/aistudio/a36fd46e-62a5-4705-9363-b88da8a1c3c2_0d947c21.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-skin-10",
+      "category": "Skin Care & Facial",
+      "subGroup": "Skin Treatments",
+      "name": "Skin Brightening",
+      "image": "/assets/aistudio/a36fd46e-62a5-4705-9363-b88da8a1c3c2_0d947c21.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-skin-11",
+      "category": "Skin Care & Facial",
+      "subGroup": "Premium Facial",
+      "name": "Korean Facial",
+      "image": "/assets/aistudio/a36fd46e-62a5-4705-9363-b88da8a1c3c2_0d947c21.jpg",
+      "featured": true
+    },
+    {
+      "id": "srv-skin-12",
+      "category": "Skin Care & Facial",
+      "subGroup": "Premium Facial",
+      "name": "Luxury Facial",
+      "image": "/assets/aistudio/a36fd46e-62a5-4705-9363-b88da8a1c3c2_0d947c21.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-skin-13",
+      "category": "Skin Care & Facial",
+      "subGroup": "Special Treatments",
+      "name": "Face Mask",
+      "image": "/assets/aistudio/a36fd46e-62a5-4705-9363-b88da8a1c3c2_0d947c21.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-skin-14",
+      "category": "Skin Care & Facial",
+      "subGroup": "Special Treatments",
+      "name": "Face Scrubbing",
+      "image": "/assets/aistudio/a36fd46e-62a5-4705-9363-b88da8a1c3c2_0d947c21.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-skin-15",
+      "category": "Skin Care & Facial",
+      "subGroup": "Special Treatments",
+      "name": "Skin Hydration",
+      "image": "/assets/aistudio/a36fd46e-62a5-4705-9363-b88da8a1c3c2_0d947c21.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-makeup-1",
+      "category": "Makeup",
+      "subGroup": "Bridal Makeup",
+      "name": "HD Bridal Makeup",
+      "image": "/assets/service_makeup_beauty.jpg",
+      "featured": true
+    },
+    {
+      "id": "srv-makeup-2",
+      "category": "Makeup",
+      "subGroup": "Bridal Makeup",
+      "name": "Traditional Bridal Makeup",
+      "image": "/assets/service_makeup_beauty.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-makeup-3",
+      "category": "Makeup",
+      "subGroup": "Party Makeup",
+      "name": "Birthday Makeup",
+      "image": "/assets/service_makeup_beauty.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-makeup-4",
+      "category": "Makeup",
+      "subGroup": "Party Makeup",
+      "name": "Reception Makeup",
+      "image": "/assets/service_makeup_beauty.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-makeup-5",
+      "category": "Makeup",
+      "subGroup": "Party Makeup",
+      "name": "Party Makeup",
+      "image": "/assets/service_makeup_beauty.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-makeup-6",
+      "category": "Makeup",
+      "subGroup": "Engagement Makeup",
+      "name": "Engagement Makeup",
+      "image": "/assets/service_makeup_beauty.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-makeup-7",
+      "category": "Makeup",
+      "subGroup": "Engagement Makeup",
+      "name": "Pre-Wedding Makeup",
+      "image": "/assets/service_makeup_beauty.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-makeup-14",
+      "category": "Makeup",
+      "subGroup": "Engagement Makeup",
+      "name": "Pre-Wedding Shoot",
+      "image": "/assets/service_makeup_beauty.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-makeup-8",
+      "category": "Makeup",
+      "subGroup": "Regular Makeup",
+      "name": "Natural Makeup",
+      "image": "/assets/service_makeup_beauty.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-makeup-9",
+      "category": "Makeup",
+      "subGroup": "Regular Makeup",
+      "name": "Light Makeup",
+      "image": "/assets/service_makeup_beauty.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-makeup-10",
+      "category": "Makeup",
+      "subGroup": "Eye Makeup",
+      "name": "Eye Makeup",
+      "image": "/assets/service_makeup_beauty.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-makeup-11",
+      "category": "Makeup",
+      "subGroup": "Eye Makeup",
+      "name": "Eyelash Application",
+      "image": "/assets/service_makeup_beauty.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-makeup-12",
+      "category": "Makeup",
+      "subGroup": "Additional Services",
+      "name": "Saree Draping",
+      "image": "/assets/service_makeup_beauty.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-makeup-13",
+      "category": "Makeup",
+      "subGroup": "Additional Services",
+      "name": "Professional Hairstyling",
+      "image": "/assets/service_makeup_beauty.jpg",
+      "featured": false
+    },
+    {
+      "id": "srv-bath-1",
+      "category": "Bathtub & Luxury Bath Experience",
+      "subGroup": "Bath Experiences",
+      "name": "Luxury Bathtub Bath",
+      "image": "/assets/aistudio/image_acdd0ccf.png",
+      "featured": true
+    },
+    {
+      "id": "srv-bath-2",
+      "category": "Bathtub & Luxury Bath Experience",
+      "subGroup": "Bath Experiences",
+      "name": "Bubble Bath",
+      "image": "/assets/aistudio/image_acdd0ccf.png",
+      "featured": false
+    },
+    {
+      "id": "srv-bath-6",
+      "category": "Bathtub & Luxury Bath Experience",
+      "subGroup": "Bath Experiences",
+      "name": "Relaxing Bath Experience",
+      "image": "/assets/aistudio/image_acdd0ccf.png",
+      "featured": false
+    },
+    {
+      "id": "srv-bath-8",
+      "category": "Bathtub & Luxury Bath Experience",
+      "subGroup": "Body Care",
+      "name": "Body Scrubbing",
+      "image": "/assets/aistudio/image_acdd0ccf.png",
+      "featured": false
+    },
+    {
+      "id": "srv-bath-9",
+      "category": "Bathtub & Luxury Bath Experience",
+      "subGroup": "Body Care",
+      "name": "Body Polishing",
+      "image": "/assets/aistudio/image_acdd0ccf.png",
+      "featured": false
+    },
+    {
+      "id": "srv-bath-10",
+      "category": "Bathtub & Luxury Bath Experience",
+      "subGroup": "Body Care",
+      "name": "Full Body Relaxation Package",
+      "image": "/assets/aistudio/image_acdd0ccf.png",
+      "featured": false
+    },
+    {
+      "id": "srv-mani-1",
+      "category": "Manicure & Pedicure",
+      "subGroup": "Manicure",
+      "name": "Normal Manicure",
+      "image": "/assets/aistudio/image_acdd0ccf.png",
+      "featured": false
+    },
+    {
+      "id": "srv-mani-2",
+      "category": "Manicure & Pedicure",
+      "subGroup": "Manicure",
+      "name": "Premium Manicure",
+      "image": "/assets/aistudio/image_acdd0ccf.png",
+      "featured": false
+    },
+    {
+      "id": "srv-mani-3",
+      "category": "Manicure & Pedicure",
+      "subGroup": "Manicure",
+      "name": "Spa Manicure",
+      "image": "/assets/aistudio/image_acdd0ccf.png",
+      "featured": false
+    },
+    {
+      "id": "srv-mani-4",
+      "category": "Manicure & Pedicure",
+      "subGroup": "Pedicure",
+      "name": "Normal Pedicure",
+      "image": "/assets/aistudio/image_acdd0ccf.png",
+      "featured": false
+    },
+    {
+      "id": "srv-mani-5",
+      "category": "Manicure & Pedicure",
+      "subGroup": "Pedicure",
+      "name": "Premium Pedicure",
+      "image": "/assets/aistudio/image_acdd0ccf.png",
+      "featured": false
+    },
+    {
+      "id": "srv-mani-6",
+      "category": "Manicure & Pedicure",
+      "subGroup": "Pedicure",
+      "name": "Spa Pedicure",
+      "image": "/assets/aistudio/image_acdd0ccf.png",
+      "featured": true
+    },
+    {
+      "id": "srv-mani-7",
+      "category": "Manicure & Pedicure",
+      "subGroup": "Foot Care",
+      "name": "Heel Care",
+      "image": "/assets/aistudio/image_acdd0ccf.png",
+      "featured": false
+    },
+    {
+      "id": "srv-mani-8",
+      "category": "Manicure & Pedicure",
+      "subGroup": "Foot Care",
+      "name": "Dead Skin Removal",
+      "image": "/assets/aistudio/image_acdd0ccf.png",
+      "featured": false
+    },
+    {
+      "id": "srv-mani-10",
+      "category": "Manicure & Pedicure",
+      "subGroup": "Nail Care",
+      "name": "Nail Shaping",
+      "image": "/assets/aistudio/image_acdd0ccf.png",
+      "featured": false
+    },
+    {
+      "id": "srv-mani-11",
+      "category": "Manicure & Pedicure",
+      "subGroup": "Nail Care",
+      "name": "Nail Polish",
+      "image": "/assets/aistudio/image_acdd0ccf.png",
+      "featured": false
+    },
+    {
+      "id": "srv-mani-12",
+      "category": "Manicure & Pedicure",
+      "subGroup": "Nail Care",
+      "name": "Nail Art",
+      "image": "/assets/aistudio/image_acdd0ccf.png",
+      "featured": false
+    },
+    {
+      "id": "srv-mani-13",
+      "category": "Manicure & Pedicure",
+      "subGroup": "Luxury Treatments",
+      "name": "Paraffin Wax Treatment",
+      "image": "/assets/aistudio/image_acdd0ccf.png",
+      "featured": false
+    },
+    {
+      "id": "srv-mani-14",
+      "category": "Manicure & Pedicure",
+      "subGroup": "Luxury Treatments",
+      "name": "Foot Massage",
+      "image": "/assets/aistudio/image_acdd0ccf.png",
+      "featured": false
+    },
+    {
+      "id": "srv-mani-15",
+      "category": "Manicure & Pedicure",
+      "subGroup": "Luxury Treatments",
+      "name": "Luxury Foot Spa",
+      "image": "/assets/aistudio/image_acdd0ccf.png",
+      "featured": false
+    }
+  ],
+  "experts": [
+    {
+      "id": "exp-founder-shrinivas",
+      "name": "Shrinivas Kondur",
+      "designation": "Founder",
+      "specialization": "Professional Grooming & Salon Leadership",
+      "intro": "Founder of MAKE 4 Unisex Salon, dedicated to delivering trusted grooming, quality care, and a welcoming luxury experience.",
+      "photo": "/assets/aistudio/WhatsApp_Image_2026-12-10_at_6.58.59_PM_9c081799.jpeg"
+    },
+    {
+      "id": "exp-cofounder-padma",
+      "name": "Padma Kondur",
+      "designation": "Co-Founder",
+      "specialization": "Beauty Services, Skin Care & Guest Care",
+      "intro": "Co-Founder of MAKE 4 Unisex Salon, guiding customer care, hygiene standards, and personalized beauty services.",
+      "photo": "/assets/aistudio/WhatsApp_Image_2026-12-10_at_6.58.59_PM_9c081799.jpeg"
+    }
+  ],
+  "reviews": [],
+  "appointments": [],
+  "messages": [],
+  "settings": {
+    "address": "No 33/3/100, Near Raghvendra Appartment, Beside Of Nandal Sweet Home, Infront Of Dr Bhairi Clinic, Vijay Nagar, New Paccha Peth, Solapur-413005, Maharashtra",
+    "phone": "7020884551",
+    "secondaryPhone": "7020313128",
+    "whatsapp": "7020884551",
+    "whatsappGroupUrl": "https://chat.whatsapp.com/E1RO8n6P8476P08FFTMfWe",
+    "email": "make4@gmail.com",
+    "googleMapsUrl": "https://maps.app.goo.gl/CB4gK24GDMFdNyMR9?g_st=aw",
+    "instagramUrl": "https://www.instagram.com/make4unisexsalon?gwpx=MWoydHl2dTd5N2xpYQ==",
+    "facebookUrl": "",
+    "youtubeUrl": "",
+    "openingHours": [
+      {
+        "day": "Monday",
+        "open": "11:00 AM",
+        "close": "09:00 PM",
+        "closed": false
+      },
+      {
+        "day": "Tuesday",
+        "open": "11:00 AM",
+        "close": "09:00 PM",
+        "closed": false
+      },
+      {
+        "day": "Wednesday",
+        "open": "11:00 AM",
+        "close": "09:00 PM",
+        "closed": false
+      },
+      {
+        "day": "Thursday",
+        "open": "11:00 AM",
+        "close": "09:00 PM",
+        "closed": false
+      },
+      {
+        "day": "Friday",
+        "open": "11:00 AM",
+        "close": "09:00 PM",
+        "closed": false
+      },
+      {
+        "day": "Saturday",
+        "open": "11:00 AM",
+        "close": "09:00 PM",
+        "closed": false
+      },
+      {
+        "day": "Sunday",
+        "open": "11:00 AM",
+        "close": "09:00 PM",
+        "closed": false
+      }
+    ]
+  }
+}

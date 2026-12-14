@@ -1,0 +1,6 @@
+{
+  "name": "Make 4 Unisex Salon",
+  "description": "Luxury unisex hair, skin, beauty, and grooming salon website with online appointment booking and secure salon management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
